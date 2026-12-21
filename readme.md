@@ -142,7 +142,6 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [Later](https://later.com) - Review - Visual content calendar for planning and scheduling Instagram, Facebook, Twitter, and Pinterest posts.
   - [SocialBee](https://socialbee.io) - Review - Social media management platform that allows for content scheduling, recycling, and curation.
   - [ReplyZen](https://www.replyzen.ai) - Review - AI tool that automates social media comment management for Facebook and Instagram, auto replying and moderating comments.
-  - [PostEverywhere](https://posteverywhere.ai) - Review - Social media scheduling and publishing across Instagram, TikTok, YouTube, LinkedIn, Facebook, X, Threads, Pinterest, Bluesky, Discord, and Telegram, with AI captions and an API for automation.
 
 ### Social Media Advertising
 
@@ -159,7 +158,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
   - [AspireIQ](https://www.aspireiq.com) - Review - Influencer marketing software to help brands connect with creators.
   - [Traackr](https://www.traackr.com) - Review - Data-driven influencer marketing platform for building relationships and managing campaigns.
   - [Grin](https://www.grin.co) - Review - Influencer marketing software that helps brands manage influencer relationships at scale.
-
+* [PostEverywhere](https://posteverywhere.ai/) - Schedule and cross-post content across LinkedIn, X, Instagram, TikTok, YouTube, Threads, and Pinterest from one calendar.
 ## Content Marketing
 
 ### Content Creation
@@ -442,7 +441,7 @@ This list provided by **[Marketing Tools List](https://marketingtoolslist.com)**
 ## Online Resources and Courses
 
 - **[Awesome AI Marketing](https://github.com/sarahdanesh/awesome-ai-marketing)** - A curated list of AI Tools for Marketing
-- **[SEO Roadmap](https://github.com/seoroadmap/seo-roadmap)** - A Simple roadmap for your SEO journey.
+- **[Awesome Lead Generation](https://github.com/dariubs/awesome-lead-generation)** - A curated list of tools, strategies, playbooks, and resources for generating, qualifying, and converting leads.
 - **Coursera Marketing Courses** - Offers courses on digital marketing, social media marketing, and more from top universities. [Visit Coursera](https://www.coursera.org/)
 - **Google Digital Garage** - Free online courses from Google on digital marketing, data and tech. [Visit Google Digital Garage](https://learndigital.withgoogle.com/digitalgarage)
 
